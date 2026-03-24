@@ -42,7 +42,7 @@ import useAuth from "../../hooks/useAuth";
 /* Get one at: https://console.cloud.google.com                               */
 /* Enable "Maps Embed API" then create an API Key under Credentials           */
 /* -------------------------------------------------------------------------- */
-const GOOGLE_MAPS_EMBED_API_KEY = "AIzaSyCU3bIIYCB3jNeMFZGz-UIgmj5Hj78z82g";
+const GOOGLE_MAPS_EMBED_API_KEY = "xxxxxxxxxxx";
 
 /* -------------------------------------------------------------------------- */
 /* MAP MODAL                                                                   */
